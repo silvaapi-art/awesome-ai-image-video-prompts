@@ -1,1 +1,156 @@
-{"library":{"curated_prompts":72,"public_works_with_prompts":"7000+","url":"https://xlingxi.com/prompt-library?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts"},"maintainer":"Lingxi AI (xlingxi.com)","name":"awesome-ai-image-video-prompts","note":"Featured public prompts from Lingxi AI free prompt library. Member-lowest prices checked 2026-12-30; live prices on site prevail. Paid works' prompts are never included.","prompts":[{"category":"动漫/插画","id":"pub_wf_10001","member_lowest_price_cny":"¥0.03/张起","model":"gpt-image-2.5","preview":"https://xlingxi.com/work/pub_wf_10001/media?kind=thumbnail","prompt":"“超可爱治愈风的减脂食谱海报！背景是软乎乎的浅奶黄色 + 细线条小格子肌理～标题用圆滚滚的胖体字写「普通人的减脂食谱」！ 分 4 个软萌模块哦： 早餐区（标时段）：画 3 个 Q 版卡通减脂食物（比如圆滚滚的蛋、糯糯的玉米、脆黄瓜），旁边用软萌字体写「早餐 + 时段 + 营养小标签」； 午餐区（标时段）：同样画 3 个圆乎乎的卡通食材（像紫米饭团、嫩鸡胸、绿生菜），文字风格一样软萌； 晚餐区（标时段）：延续 Q 版食材 + 软萌文字的搭配； 运动区（标时段）：画两个圆脑袋小卡通人做运动（比如颠颠跑的小人、撑平板的软萌身影），配轻量说明～ 整体要软乎乎、线条圆钝钝的，颜色都是低饱和马卡龙色系，像小绘本一样可爱好懂！”","source_url":"https://xlingxi.com/prompt-library/p/pub_wf_10001?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts","title":"治愈风减脂食谱海报","type":"image"},{"category":"动漫/电影感","id":"pub_wf_10978","member_lowest_price_cny":"¥0.4219/秒起","model":"【稳定】seedance2.6","preview":"https://xlingxi.com/work/pub_wf_10978/media?kind=thumbnail","prompt":"Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall woman with long black hair in a glossy black bodysuit walks forward, then crouches low. Extreme close-up of her eyes turning from brown-green to glowing yellow-green with slit pupils. Overhead shot: her body bends forward onto the leaf-covered ground as a black tail appears. Close-up of huge black paws with sharp claws pressing into dry leaves. Final close-up of a black panther's face with glowing green eyes staring at the camera. Smooth morph transformation, shallow depth of field, 4K, ultra detailed. Negative: blurry, deformed, extra limbs, text, watermark, cartoon.","source_url":"https://xlingxi.com/prompt-library/p/pub_wf_10978?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts","title":"雨林变形镜头","type":"video"},{"category":"短剧/电影感","id":"pub_wf_11835","member_lowest_price_cny":"¥0.4219/秒起","model":"【稳定】seedance2.6","preview":"https://xlingxi.com/work/pub_wf_11835/media?kind=thumbnail","prompt":"Create a 30-second ultra-realistic personal home video set in suburban America in 2004. It looks genuinely recorded on a consumer MiniDV camcorder. The camera itself is never visible. No cinematic shots, no polished lighting, no modern aesthetics, no AI look. A young American woman in her early 20s gets her first silver flip phone and excitedly shows it to her best friend outside a small convenience store, with casual dialogue, a blurry photo together, a walk through the neighborhood, and a final phone call at home. Make it feel like a real forgotten personal memory from 2004. (Full text on source page.)","source_url":"https://xlingxi.com/prompt-library/p/pub_wf_11835?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts","title":"2004 MiniDV 家庭录像短剧","type":"video"}],"updated":"2026-12-30"}
+{
+  "library": {
+    "curated_prompts": 72,
+    "public_works_with_prompts": "7000+",
+    "url": "https://xlingxi.com/prompt-library?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts"
+  },
+  "maintainer": "Lingxi AI (xlingxi.com)",
+  "name": "awesome-ai-image-video-prompts",
+  "note": "Featured public prompts from Lingxi AI free prompt library. Member-lowest prices checked 2026-12-30; live prices on site prevail. Paid works' prompts are never included.",
+  "prompts": [
+    {
+      "category": "动漫/插画",
+      "id": "pub_wf_10001",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_10001/media?kind=thumbnail",
+      "prompt": "“超可爱治愈风的减脂食谱海报！背景是软乎乎的浅奶黄色 + 细线条小格子肌理～标题用圆滚滚的胖体字写「普通人的减脂食谱」！ 分 4 个软萌模块哦： 早餐区（标时段）：画 3 个 Q 版卡通减脂食物（比如圆滚滚的蛋、糯糯的玉米、脆黄瓜），旁边用软萌字体写「早餐 + 时段 + 营养小标签」； 午餐区（标时段）：同样画 3 个圆乎乎的卡通食材（像紫米饭团、嫩鸡胸、绿生菜），文字风格一样软萌； 晚餐区（标时段）：延续 Q 版食材 + 软萌文字的搭配； 运动区（标时段）：画两个圆脑袋小卡通人做运动（比如颠颠跑的小人、撑平板的软萌身影），配轻量说明～ 整体要软乎乎、线条圆钝钝的，颜色都是低饱和马卡龙色系，像小绘本一样可爱好懂！”",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10001?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "治愈风减脂食谱海报",
+      "type": "image"
+    },
+    {
+      "category": "动漫/电影感",
+      "id": "pub_wf_10978",
+      "member_lowest_price_cny": "¥0.4219/秒起",
+      "model": "【稳定】seedance2.6",
+      "preview": "https://xlingxi.com/work/pub_wf_10978/media?kind=thumbnail",
+      "prompt": "Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall woman with long black hair in a glossy black bodysuit walks forward, then crouches low. Extreme close-up of her eyes turning from brown-green to glowing yellow-green with slit pupils. Overhead shot: her body bends forward onto the leaf-covered ground as a black tail appears. Close-up of huge black paws with sharp claws pressing into dry leaves. Final close-up of a black panther's face with glowing green eyes staring at the camera. Smooth morph transformation, shallow depth of field, 4K, ultra detailed. Negative: blurry, deformed, extra limbs, text, watermark, cartoon.",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10978?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "雨林变形镜头",
+      "type": "video"
+    },
+    {
+      "category": "短剧/电影感",
+      "id": "pub_wf_11835",
+      "member_lowest_price_cny": "¥0.4219/秒起",
+      "model": "【稳定】seedance2.6",
+      "preview": "https://xlingxi.com/work/pub_wf_11835/media?kind=thumbnail",
+      "prompt": "Create a 30-second ultra-realistic personal home video set in suburban America in 2004. It looks genuinely recorded on a consumer MiniDV camcorder. The camera itself is never visible. No cinematic shots, no polished lighting, no modern aesthetics, no AI look. A young American woman in her early 20s gets her first silver flip phone and excitedly shows it to her best friend outside a small convenience store, with casual dialogue, a blurry photo together, a walk through the neighborhood, and a final phone call at home. Make it feel like a real forgotten personal memory from 2004. (Full text on source page.)",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_11835?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "2004 MiniDV 家庭录像短剧",
+      "type": "video"
+    },
+    {
+      "category": "动漫/分秒叙事",
+      "id": "pub_wf_10980",
+      "member_lowest_price_cny": "¥0.4219/秒起",
+      "model": "【稳定】seedance2.6",
+      "preview": "https://xlingxi.com/work/pub_wf_10980/media?kind=thumbnail",
+      "prompt": "0–5s/5–10s/10–15s 三段分秒叙事：老妇人编织星空围巾并抛向夜空（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10980?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "编织夜空 Knitting the Sky",
+      "type": "video"
+    },
+    {
+      "category": "动漫/时间码运镜",
+      "id": "pub_wf_10981",
+      "member_lowest_price_cny": "¥0.4219/秒起",
+      "model": "【稳定】seedance2.6",
+      "preview": "https://xlingxi.com/work/pub_wf_10981/media?kind=thumbnail",
+      "prompt": "时间码逐段运镜：光点→光门→未来都市→水滴变行星→品牌落版（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10981?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "15秒概念宣传片分镜",
+      "type": "video"
+    },
+    {
+      "category": "短剧/分镜",
+      "id": "pub_wf_13068",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_13068/media?kind=thumbnail",
+      "prompt": "4×4 分镜故事板，16格逐格动作、人物一致性锚点（完整提示词见原作页）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_13068?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "16宫格分镜故事板《深海人鱼姬舞》",
+      "type": "image"
+    },
+    {
+      "category": "动漫/角色一致性",
+      "id": "pub_wf_11103",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_11103/media?kind=thumbnail",
+      "prompt": "Character Sheet of an original adult young man with glasses and long dark hair, wearing a simple cream shirt and dark trousers. Multiple angles: front, side and back, plus three expressive facial variations. Digital drawing, clean pale background, sharp anime-style linework, soft pastel palette with high contrast. Separate the poses clearly and keep all figures fully inside the square canvas.",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_11103?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "角色设定表 Character Sheet",
+      "type": "image"
+    },
+    {
+      "category": "短剧/角色",
+      "id": "pub_wf_13149",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_13149/media?kind=thumbnail",
+      "prompt": "中心人物锚点+素描/拍立得/笔记本分区拼贴（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_13149?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "动漫角色设计表拼贴海报",
+      "type": "image"
+    },
+    {
+      "category": "产品/文创",
+      "id": "pub_wf_10005",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_10005/media?kind=thumbnail",
+      "prompt": "2.5D浮雕青花瓷冰箱贴，三层浮雕高度、轮廓边界约束（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10005?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "苏州青花瓷冰箱贴",
+      "type": "image"
+    },
+    {
+      "category": "风景/场景",
+      "id": "pub_wf_11171",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_11171/media?kind=thumbnail",
+      "prompt": "结构化字段的微缩城市系列模板：曼谷/巴黎/纽约/伦敦（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_11171?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "3D微缩折叠城市地图",
+      "type": "image"
+    },
+    {
+      "category": "动漫/幽默",
+      "id": "pub_wf_11104",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_11104/media?kind=thumbnail",
+      "prompt": "互联网幽默风格插画，一只穿衬衫、系松领带的Q版社畜狗在办公室茶水间发呆。极简主义涂鸦线条，表情夸张滑稽，死鱼眼、神情呆滞。画面包含汉堡与一台复印机，汉堡和复印机呈现违和的写实摄影质感，与卡通角色形成混合媒介拼贴艺术效果。色彩明快，带有幽默感。背景是简洁办公室茶水间，不出现真实品牌标识。",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_11104?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "Q版社畜狗混合媒介插画",
+      "type": "image"
+    },
+    {
+      "category": "人像/封面",
+      "id": "pub_wf_10866",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_10866/media?kind=thumbnail",
+      "prompt": "9:16封面模板：主体下三分之一、顶部留白、逐色分配（完整提示词见 cases-2026-12-30-batch2.md）",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_10866?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "东方禅意极简封面",
+      "type": "image"
+    },
+    {
+      "category": "产品/食品",
+      "id": "pub_wf_11023",
+      "member_lowest_price_cny": "¥0.03/张起",
+      "model": "gpt-image-2.5",
+      "preview": "https://xlingxi.com/work/pub_wf_11023/media?kind=thumbnail",
+      "prompt": "Ultra-realistic product photography of a strawberry soft-serve ice cream with headline typography and price badge (full prompt in cases-2026-12-30-batch2.md)",
+      "source_url": "https://xlingxi.com/prompt-library/p/pub_wf_11023?utm_source=github&utm_medium=readme&utm_campaign=awesome_prompts",
+      "title": "草莓冰淇淋产品广告图",
+      "type": "image"
+    }
+  ],
+  "updated": "2026-12-30"
+}
